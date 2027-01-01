@@ -17,7 +17,7 @@ members = [".", "crates/yagura-core", "crates/yagura-tui"]
 yagura-core = { path = "crates/yagura-core" }
 eframe = "0.36"
 egui = "0.36"
-sysinfo = { version = "0.39", default-features = false, features = ["disk", "network", "system", "user"] }
+sysinfo = { version = "0.40", default-features = false, features = ["disk", "network", "system", "user"] }
 crossbeam-channel = "0.5"
 serde = { version = "1", features = ["derive"] }
 toml = "1.1"
@@ -95,7 +95,7 @@ ito-testcheck = { git = "https://github.com/uchmk/ito", rev = "596ca5be4edeb6da4
 plist = { version = "1.8", default-features = false }
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Wdk_Graphics_Direct3D",
     "Win32_Devices_DeviceAndDriverInstallation",
     "Win32_Devices_Properties",
